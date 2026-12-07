@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+.venv/
+__pycache__/
+
+# Datos descargados y base generada: se recrean con los scripts
+# (son cientos de MB y vienen de fuentes públicas)
+datos/
+
+# Borradores y ejercicios de práctica
+consultas/0E_*
+
+# Archivos temporales de descargas interrumpidas
+*.parcial
