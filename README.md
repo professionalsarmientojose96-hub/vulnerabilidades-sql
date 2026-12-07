@@ -93,10 +93,11 @@ pero el promedio es de 52.4: unos pocos casos de cientos de días (hasta 904) in
 20 CVE tienen días negativos: CISA las agregó antes de que NVD las publicara (zero-days explotados antes de
 su divulgación).
 
-**3. El ransomware entra por el perímetro** (`07_proveedores_ransomware.sql`).
+**3. Microsoft y los equipos de perímetro, en la mira del ransomware** (`07_proveedores_ransomware.sql`).
 362 de las 1,814 vulnerabilidades de KEV (20%) se han usado en campañas de ransomware. Microsoft encabeza con 117;
-después vienen sobre todo equipos de perímetro: VPN y firewalls de Fortinet, SonicWall, Ivanti, Citrix y Cisco,
-y almacenamiento en red de QNAP.
+6 de los 11 proveedores que le siguen son de equipos de perímetro: VPN y firewalls de Fortinet, SonicWall,
+Ivanti, Citrix y Cisco, y almacenamiento en red de QNAP. Los demás son software de servidor (Oracle, VMware,
+Apache, Atlassian) y Adobe.
 
 **4. Las más explotables son las más famosas** (`03_kev_con_mayor_epss.sql`).
 43 KEV empatan en el EPSS máximo (0.99999); entre ellas aparecen Log4Shell (Log4j), Heartbleed (OpenSSL), Shellshock (Bash),
