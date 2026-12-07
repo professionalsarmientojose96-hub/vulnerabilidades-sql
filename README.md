@@ -5,8 +5,10 @@ Junta tres fuentes públicas en **DuckDB** y permite responder preguntas como:
 
 > *¿Qué vulnerabilidades críticas de Django ya se están explotando, ordenadas por probabilidad de ataque?*
 
-Es parte de una suite de seguridad personal, junto con **AWELA** (analizador de logs de Windows) y
-**AWELO** (analizador de logs de Linux).
+Es parte de una suite de seguridad personal, junto con
+**[AWELA](https://github.com/professionalsarmientojose96-hub/Advanced_Windows_Event_Log_Analyzer)**
+(analizador de logs de Windows) y **[AWELO](https://github.com/professionalsarmientojose96-hub/AWELO)**
+(analizador de logs de Linux).
 
 ## Fuentes de datos
 
@@ -16,7 +18,7 @@ Es parte de una suite de seguridad personal, junto con **AWELA** (analizador de 
 | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Vulnerabilidades que ya se explotan en el mundo real |
 | [FIRST EPSS](https://www.first.org/epss/) | Probabilidad diaria de que cada CVE sea explotado en los próximos 30 días |
 
-Por defecto se cargan los CVE de **2024 a 2026** (~186 mil). Se cambia en `ANIOS_NVD` de `descargar_datos.py`.
+Por defecto se cargan los CVE de **2024 a 2026** (~190 mil). Se cambia en `ANIOS_NVD` de `descargar_datos.py`.
 
 ## Requisitos
 
