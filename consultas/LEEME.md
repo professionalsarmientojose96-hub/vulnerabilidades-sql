@@ -24,3 +24,4 @@ reconstruirla.
 6. ¿Cuántos días pasan entre que se publica una CVE y CISA la agrega a KEV? (resta de fechas, `AVG`, `MEDIAN`)
 7. ¿Qué proveedores acumulan más vulnerabilidades explotadas en ransomware? (`WHERE` + `GROUP BY` + `HAVING`)
 8. Evolución mensual de CVE críticas, con el acumulado del año. (`SUM() OVER (ORDER BY ...)`, CTE con `WITH`)
+9. ¿Qué tipos de falla (CWE) se explotan más de lo que pesan en el total? (CTE, `count(*) FILTER`, razones)
