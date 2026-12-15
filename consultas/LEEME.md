@@ -25,3 +25,4 @@ reconstruirla.
 7. ¿Qué proveedores acumulan más vulnerabilidades explotadas en ransomware? (`WHERE` + `GROUP BY` + `HAVING`)
 8. Evolución mensual de CVE críticas, con el acumulado del año. (`SUM() OVER (ORDER BY ...)`, CTE con `WITH`)
 9. ¿Qué tipos de falla (CWE) se explotan más de lo que pesan en el total? (CTE, `count(*) FILTER`, razones)
+10. Si parchas según CVSS, EPSS o una combinación, ¿cuánto trabajo es y cuántas explotadas cubres? (`UNION ALL`, banderas booleanas)
