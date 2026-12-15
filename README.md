@@ -108,6 +108,29 @@ BlueKeep (RDP) y ProxyShell (Exchange): años después, siguen entre las más pr
 fabricantes califican sus propias CVE: la vista `mejor_cvss` usa esos puntajes cuando NVD todavía no ha
 analizado la CVE.
 
+**6. La falla más reportada es de las que menos se explotan** (`09_cwe_mas_explotados.sql`).
+XSS es el 14.1% de las CVE con tipo de falla asignado, pero solo el 1.9% de las que están en KEV: 1 de cada 2,225
+termina explotada. En el otro extremo están las fallas que dan control del servidor o se brincan la autenticación:
+saltarse el login por una ruta alterna (CWE-288), 1 de cada 37; deserialización insegura (CWE-502), 1 de cada 80;
+inyección de comandos del sistema (CWE-78), 1 de cada 86. CWE-288 pesa 8 veces más entre las explotadas que en el
+total. Una CVE puede tener varios CWE; se excluyen las rechazadas y las etiquetas `NVD-CWE-*`.
+
+**7. Parchar solo lo crítico es mucho trabajo y deja fuera más de la mitad de lo explotado**
+(`10_reglas_de_priorizacion.sql`). Contra las 594 CVE de 2024 a 2026 que están en KEV:
+
+| Regla | CVE a parchar | KEV que cubre |
+|---|---|---|
+| CVSS crítica | 22,673 | 45.6% |
+| CVSS alta o crítica | 94,266 | 88.0% |
+| EPSS ≥ 10% | 2,046 | 68.2% |
+| Crítica o EPSS ≥ 10% | 23,840 | 74.9% |
+
+Con EPSS hay 11 veces menos trabajo que con CVSS crítico y se cubren más explotadas, pero ninguna regla basta:
+en todo el catálogo, 435 de las 1,814 KEV (24%) tienen EPSS menor a 10%, y 45 de ellas se usaron en ransomware.
+Por eso el orden es KEV primero, luego EPSS y al final CVSS.
+*Cuidado:* el EPSS es el del 06/12/2026, cuando esas CVE ya estaban en KEV, y entrar a KEV suele subirlo, así que la
+cobertura de EPSS sale optimista.
+
 ## Aviso
 
 This product uses data from the NVD but is not endorsed or certified by the NVD.
